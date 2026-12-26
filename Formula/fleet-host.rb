@@ -1,9 +1,9 @@
 class FleetHost < Formula
   desc "Fleet host agent — contribute your machine to the fleet and earn"
   homepage "https://sadigitalsolutions.in"
-  version "0.34.0"
-  url "https://fleet-downloads-sadigital.s3.ap-south-1.amazonaws.com/fleet-host-darwin-arm64-81bd2afcad09.tar.gz"
-  sha256 "8520bb0c25c4d2802973db143501e18ff49f8679c6dbaaa7a8453a778e58edd0"
+  version "0.35.0"
+  url "https://fleet-downloads-sadigital.s3.ap-south-1.amazonaws.com/fleet-host-darwin-arm64-434509627a99.tar.gz"
+  sha256 "d08aa1fdc00b645acffc9a740247824a8db17ab2a6f55aead31b078bb9c12fe9"
 
   depends_on :macos
   depends_on arch: :arm64
